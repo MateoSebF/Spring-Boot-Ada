@@ -1,4 +1,4 @@
-package com.lab9.ada;
+package com.labs.ada;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
